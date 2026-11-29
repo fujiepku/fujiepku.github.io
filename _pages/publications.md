@@ -23,7 +23,7 @@ author_profile: true
 
 <li>Chun-Chieh Yu#, Xianglong Du#, Hyuga Kato, Kuo-Yang Chiang, Tatsuhiko Ohto, Johannes Hunger, Mischa Bonn, <b>Fujie Tang*</b>, and Yuki Nagata*. Two Distinct Types of Free O-H Groups at the Water-Air Interface. <b><i>Phys. Rev. Lett.</i></b>, 2026, accepted. (∗corresponding author)</li>
 
-<li>Zixuan Wei, Ying Xiang, Hesam Makki, Wanlin Xu, Xingli Chen, Chao Deng, ShengBi, Xiaohui Yang, Yan Sun, Feng Wang*, Jianhua Chen*, Paola Carbone, <b>Fujie Tang*</b>, Alessandro Troisi, Jun Cheng*. Beyond Swelling: Electrochemical Doping Tunes the Balance between Ion Compensation and Exchange in a Hydrated Organic Mixed Ionic–Electronic Conductor. <b><i>J. Am. Chem. Soc.</i></b>, 2026, accepted. (∗corresponding author)</li>
+<li>Zixuan Wei, Ying Xiang, Hesam Makki, Wanlin Xu, Xingli Chen, Chao Deng, ShengBi, Xiaohui Yang, Yan Sun, Feng Wang*, Jianhua Chen*, Paola Carbone, <b>Fujie Tang*</b>, Alessandro Troisi, Jun Cheng*. Beyond Swelling: Electrochemical Doping Tunes the Balance between Ion Compensation and Exchange in a Hydrated Organic Mixed Ionic–Electronic Conductor. <b><i>J. Am. Chem. Soc.</i></b>, 2026, 148, 49851–49862.. (∗corresponding author)</li>
 
 <li>Fanjie Xu, Jinyuan Hu, Jingxiang Zou, Junjie Wang, Boying Huang, Zhifeng Gao, Xiaohong Ji*, Weinan E, Zhong-Qun Tian, <b>Fujie Tang*</b>, Jun Cheng*. NMRPeak: a ready-to-use intelligent system for molecular structure elucidation enabled by synergistic cross-modal learning. <b><i>Nat. Commun.</i></b>, 2026, accepted. (∗corresponding author)</li>
 
