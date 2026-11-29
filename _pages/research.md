@@ -211,7 +211,7 @@ By linking molecular structure, dynamics, and spectroscopy, we aim to understand
 
 ### Selected Publications
 
-1. Chun-Chieh Yu\#, Xianglong Du\#, Hyuga Kato, Kuo-Yang Chiang, Tatsuhiko Ohto, Johannes Hunger, Mischa Bonn, **F. Tang\***, and Yuki Nagata*. Two Distinct Types of Free O-H Groups at the Water-Air Interface. <b><i>Phys. Rev. Lett.</i></b>, 2026, accepted. 
+1. Chun-Chieh Yu\#, Xianglong Du\#, Hyuga Kato, Kuo-Yang Chiang, Tatsuhiko Ohto, Johannes Hunger, Mischa Bonn, **F. Tang\***, and Yuki Nagata*. Two Distinct Types of Free O-H Groups at the Water-Air Interface. *Physical Review Letters*, 2026, accepted. 
 
 2. M. Xia, X. Du, C. Wang, J. Liu, Z. Zhou, Y.-R. Qiu, Y.-H. Wang, **F. Tang\***, and S. Hu\*, Ion-Disrupted Hydrogen-Bond Networks Enable Fast Water Transport under Two-Dimensional Confinement, *Nature Communications*, **2026**, *17*, 8585.
 
