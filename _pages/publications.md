@@ -6,7 +6,7 @@ author_profile: true
 ---
 ### An up-to-date list of my publications can be found on my Google Scholar page: [Google Scholar](https://scholar.google.com/citations?user=-Rx1hiIAAAAJ&hl=en) 
 
-### **Highlights**: 36 published papers, first/co-first/corresponding/co-corresponding author papers = 24, cited 2254 times, h-index = 19. (Updated: Nov-10-2026)
+### **Highlights**: 36 published papers, first/co-first/corresponding/co-corresponding author papers = 24, cited 2293 times, h-index = 19. (Updated: Nov-29-2026)
 
 <ol reversed>
 
