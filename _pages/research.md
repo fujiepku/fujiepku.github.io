@@ -143,7 +143,7 @@ The long-term vision is to establish an interpretable framework:
 
 2. F. Xu, J. Hu, J. Zou, J. Wang, B. Huang, Z. Gao, X. Ji\*, W. E, Z.-Q. Tian, **F. Tang\***, and J. Cheng\*, NMRPeak: a ready-to-use intelligent system for molecular structure elucidation enabled by synergistic cross-modal learning, *Nature Communications*, **2026**, accepted. [arXiv:2602.08752](https://arxiv.org/abs/2602.08752).
 
-3. S. Zhong, Y. Zhao, B. Huang, F. Xu, P. Xu, H. Tao, X. Fang\*, J. Cheng\*, and **F. Tang\***, Uni-XAS: Alignment-Driven Bidirectional Multimodal Learning for X-ray Absorption Spectroscopy, *Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)*, **2026**, accepted. [arXiv:2607.20906](https://arxiv.org/abs/2607.20906).
+3. S. Zhong, Y. Zhao, B. Huang, F. Xu, P. Xu, H. Tao, X. Fang\*, J. Cheng\*, and **F. Tang\***, Uni-XAS: Alignment-Driven Bidirectional Multimodal Learning for X-ray Absorption Spectroscopy,  *Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)*, **2026**, *10*, 15802–15811. [arXiv:2607.20906](https://arxiv.org/abs/2607.20906).
 
 4. F. Xu, W. Guo, F. Wang, L. Yao, H. Wang, **F. Tang\***, Z. Gao\*, L. Zhang, W. E, Z.-Q. Tian, and J. Cheng\*, Toward a Unified Benchmark and Framework for Deep Learning-Based Prediction of Nuclear Magnetic Resonance Chemical Shifts, *Nature Computational Science*, **2025**, *5*, 292–300. [arXiv:2408.15681](https://arxiv.org/abs/2408.15681).
 
@@ -211,16 +211,18 @@ By linking molecular structure, dynamics, and spectroscopy, we aim to understand
 
 ### Selected Publications
 
-1. M. Xia, X. Du, C. Wang, J. Liu, Z. Zhou, Y.-R. Qiu, Y.-H. Wang, **F. Tang\***, and S. Hu\*, Ion-Disrupted Hydrogen-Bond Networks Enable Fast Water Transport under Two-Dimensional Confinement, *Nature Communications*, **2026**, *17*, 8585.
+1. Chun-Chieh Yu\#, Xianglong Du\#, Hyuga Kato, Kuo-Yang Chiang, Tatsuhiko Ohto, Johannes Hunger, Mischa Bonn, **F. Tang\***, and Yuki Nagata*. Two Distinct Types of Free O-H Groups at the Water-Air Interface. <b><i>Phys. Rev. Lett.</i></b>, 2026, accepted. 
 
-2. X. Du, J. Cheng\*, and **F. Tang\***, Machine-Learning Accelerated Computational Spectroscopy Reveals Vibrational Signature of the Oxidation Level of Graphene in Contact with Water, *The Journal of Physical Chemistry Letters*, **2026**, *17*, 1471–1478. [arXiv:2507.00364](https://arxiv.org/abs/2507.00364).
+2. M. Xia, X. Du, C. Wang, J. Liu, Z. Zhou, Y.-R. Qiu, Y.-H. Wang, **F. Tang\***, and S. Hu\*, Ion-Disrupted Hydrogen-Bond Networks Enable Fast Water Transport under Two-Dimensional Confinement, *Nature Communications*, **2026**, *17*, 8585.
 
-3. Y. Wang\#, **F. Tang\#**, X. Yu, K.-Y. Chiang, C.-C. Yu, T. Ohto, Y. Chen, Y. Nagata\*, and M. Bonn\*, Interfaces Govern Structure of Angstrom-Scale Confined Water Solutions, *Nature Communications*, **2025**, *16*, 7288. [arXiv:2310.10354](https://arxiv.org/abs/2310.10354).
+3. X. Du, J. Cheng\*, and **F. Tang\***, Machine-Learning Accelerated Computational Spectroscopy Reveals Vibrational Signature of the Oxidation Level of Graphene in Contact with Water, *The Journal of Physical Chemistry Letters*, **2026**, *17*, 1471–1478. [arXiv:2507.00364](https://arxiv.org/abs/2507.00364).
 
-4. Y. Wang\#, **F. Tang#**, X. Yu, T. Ohto, Y. Nagata\*, and M. Bonn\*, Heterodyne-Detected Sum-Frequency Generation Vibrational Spectroscopy Reveals Aqueous Molecular Structure at the Suspended Graphene/Water Interface, *Angewandte Chemie International Edition*, **2024**, *63*, e202319503.
+4. Y. Wang\#, **F. Tang\#**, X. Yu, K.-Y. Chiang, C.-C. Yu, T. Ohto, Y. Chen, Y. Nagata\*, and M. Bonn\*, Interfaces Govern Structure of Angstrom-Scale Confined Water Solutions, *Nature Communications*, **2025**, *16*, 7288. [arXiv:2310.10354](https://arxiv.org/abs/2310.10354).
 
-5. X. Du, W. Shao, C. Bao, L. Zhang, J. Cheng\*, and **F. Tang\***, Revealing the Molecular Structures of α-Al₂O₃(0001)–Water Interface by Machine Learning-Based Computational Vibrational Spectroscopy, *The Journal of Chemical Physics*, **2024**, *161*, 124702. JCP Editor’s Pick. [arXiv:2407.15338](https://arxiv.org/abs/2407.15338).
+5. Y. Wang\#, **F. Tang#**, X. Yu, T. Ohto, Y. Nagata\*, and M. Bonn\*, Heterodyne-Detected Sum-Frequency Generation Vibrational Spectroscopy Reveals Aqueous Molecular Structure at the Suspended Graphene/Water Interface, *Angewandte Chemie International Edition*, **2024**, *63*, e202319503.
 
-6. **F. Tang**, T. Ohto, S. Sun, J. R. Rouxel, S. Imoto, E. H. G. Backus, S. Mukamel, M. Bonn, and Y. Nagata\*, Molecular Structure and Modeling of Water–Air and Ice–Air Interfaces Monitored by Sum-Frequency Generation, *Chemical Reviews*, **2020**, *120*, 3633–3667.
+6. X. Du, W. Shao, C. Bao, L. Zhang, J. Cheng\*, and **F. Tang\***, Revealing the Molecular Structures of α-Al₂O₃(0001)–Water Interface by Machine Learning-Based Computational Vibrational Spectroscopy, *The Journal of Chemical Physics*, **2024**, *161*, 124702. JCP Editor’s Pick. [arXiv:2407.15338](https://arxiv.org/abs/2407.15338).
 
-7. S. Sun\#, **F. Tang\#**, S. Imoto, D. R. Moberg, T. Ohto, F. Paesani, M. Bonn\*, E. H. G. Backus\*, and Y. Nagata\*, Orientational Distribution of Free OH Groups of Interfacial Water Is Exponential, *Physical Review Letters*, **2018**, *121*, 246101.
+7. **F. Tang**, T. Ohto, S. Sun, J. R. Rouxel, S. Imoto, E. H. G. Backus, S. Mukamel, M. Bonn, and Y. Nagata\*, Molecular Structure and Modeling of Water–Air and Ice–Air Interfaces Monitored by Sum-Frequency Generation, *Chemical Reviews*, **2020**, *120*, 3633–3667.
+
+8. S. Sun\#, **F. Tang\#**, S. Imoto, D. R. Moberg, T. Ohto, F. Paesani, M. Bonn\*, E. H. G. Backus\*, and Y. Nagata\*, Orientational Distribution of Free OH Groups of Interfacial Water Is Exponential, *Physical Review Letters*, **2018**, *121*, 246101.
