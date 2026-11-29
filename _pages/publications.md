@@ -27,7 +27,7 @@ author_profile: true
 
 <li>Zixuan Wei, Ying Xiang, Hesam Makki, Wanlin Xu, Xingli Chen, Chao Deng, ShengBi, Xiaohui Yang, Yan Sun, Feng Wang*, Jianhua Chen*, Paola Carbone, <b>Fujie Tang*</b>, Alessandro Troisi, Jun Cheng*. Beyond Swelling: Electrochemical Doping Tunes the Balance between Ion Compensation and Exchange in a Hydrated Organic Mixed Ionic–Electronic Conductor. <b><i>J. Am. Chem. Soc.</i></b>, 2026, 148, 49851–49862. (∗corresponding author)</li>
 
-<li>Suyang Zhong#, Yuhao Zhao#, Boying Huang, Fanjie Xu, Pengwei Xu, Haoyi Tao, Xi Fang*, Jun Cheng*, <b>Fujie Tang*</b>. Uni-XAS: Alignment-Driven Bidirectional Multimodal Learning for X-ray Absorption Spectroscopy. <b><i>34th ACM International Conference on Multimedia (ACM MM)</i></b>, 2026, 10, 15802–15811. (∗corresponding author)</li>
+<li>Suyang Zhong#, Yuhao Zhao#, Boying Huang, Fanjie Xu, Pengwei Xu, Haoyi Tao, Xi Fang*, Jun Cheng*, <b>Fujie Tang*</b>. Uni-XAS: Alignment-Driven Bidirectional Multimodal Learning for X-ray Absorption Spectroscopy. <b><i>Proceedings of 34th ACM International Conference on Multimedia (ACM MM)</i></b>, 2026, 10, 15802–15811. (∗corresponding author)</li>
 
 <li>Mingyang Xia#, Xianglong Du#, Canbin Wang, Jinguo Liu, Zhihua Zhou, Ying-Ru Qiu, Yao-Hui Wang, <b>Fujie Tang*</b>, Sheng Hu*. Ion-disrupted hydrogen-bond networks enable fast water transport under two-dimensional confinement. <b><i>Nat. Commun.</i></b>, 2026, 17, 8585. (∗corresponding author)</li>
 
